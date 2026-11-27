@@ -1,0 +1,100 @@
+{
+  "clip": {
+    "rsvqa_5fold_cv": {
+      "P@5_mean": 0.448,
+      "P@5_std": 0.2547,
+      "P@10_mean": 0.464,
+      "P@10_std": 0.1741,
+      "MRR_mean": 0.6644
+    },
+    "doab_retrieval_mean_P@10": 0.575,
+    "doab_zeroshot_classification_acc": 0.3767,
+    "phrasing_sensitivity": [
+      {
+        "query_a": "irrigated fields near a river",
+        "query_b": "canal-adjacent cropland",
+        "spearman_rho": 0.7437,
+        "top10_jaccard": 0.3333,
+        "query_a_P@10": 0.5
+      },
+      {
+        "query_a": "harvested agricultural plots",
+        "query_b": "farmland and annual crop fields",
+        "spearman_rho": 0.9321,
+        "top10_jaccard": 0.5385,
+        "query_a_P@10": 0.5
+      },
+      {
+        "query_a": "green pasture and grazing land",
+        "query_b": "meadows and grassland",
+        "spearman_rho": 0.7172,
+        "top10_jaccard": 0.4286,
+        "query_a_P@10": 0.7
+      },
+      {
+        "query_a": "river flowing through land",
+        "query_b": "waterway and river channel",
+        "spearman_rho": 0.759,
+        "top10_jaccard": 0.4286,
+        "query_a_P@10": 0.6
+      }
+    ],
+    "robustness_cloud": {
+      "mean_spearman_rho": 0.5054,
+      "mean_top10_jaccard": 0.0263
+    },
+    "robustness_noise": {
+      "mean_spearman_rho": 0.2908,
+      "mean_top10_jaccard": 0.0132
+    }
+  },
+  "remoteclip": {
+    "rsvqa_5fold_cv": {
+      "P@5_mean": 0.544,
+      "P@5_std": 0.208,
+      "P@10_mean": 0.528,
+      "P@10_std": 0.1638,
+      "MRR_mean": 0.6947
+    },
+    "doab_retrieval_mean_P@10": 0.8,
+    "doab_zeroshot_classification_acc": 0.3367,
+    "phrasing_sensitivity": [
+      {
+        "query_a": "irrigated fields near a river",
+        "query_b": "canal-adjacent cropland",
+        "spearman_rho": 0.747,
+        "top10_jaccard": 0.1765,
+        "query_a_P@10": 0.8
+      },
+      {
+        "query_a": "harvested agricultural plots",
+        "query_b": "farmland and annual crop fields",
+        "spearman_rho": 0.9462,
+        "top10_jaccard": 0.3333,
+        "query_a_P@10": 0.9
+      },
+      {
+        "query_a": "green pasture and grazing land",
+        "query_b": "meadows and grassland",
+        "spearman_rho": 0.7893,
+        "top10_jaccard": 0.5385,
+        "query_a_P@10": 0.7
+      },
+      {
+        "query_a": "river flowing through land",
+        "query_b": "waterway and river channel",
+        "spearman_rho": 0.6949,
+        "top10_jaccard": 0.25,
+        "query_a_P@10": 0.8
+      }
+    ],
+    "robustness_cloud": {
+      "mean_spearman_rho": 0.628,
+      "mean_top10_jaccard": 0.1601
+    },
+    "robustness_noise": {
+      "mean_spearman_rho": 0.3358,
+      "mean_top10_jaccard": 0.0263
+    }
+  }
+}
